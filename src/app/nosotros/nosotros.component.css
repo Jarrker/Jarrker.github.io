@@ -1,0 +1,259 @@
+/* Contenedor principal de la introducción "Sobre Nosotros" */
+.nosotros-intro {
+  max-width: 1200px; /* Máximo ancho para centrar contenido */
+  margin: 3rem auto; /* Margen arriba y abajo, centrado horizontal */
+  padding: 0 1rem;   /* Espaciado horizontal */
+}
+
+/* Título principal de la sección Nosotros */
+.nosotros-intro h1 {
+  font-size: 2.5rem;  /* Tamaño grande de fuente */
+  font-weight: 700;   /* Negrita */
+  margin-bottom: 1.5rem; /* Espacio debajo */
+}
+
+/* Contenedor flexible para el texto y la imagen */
+.intro-flex {
+  display: flex;       /* Contenedor flexbox */
+  gap: 2rem;           /* Separación entre hijos */
+  align-items: center; /* Centra verticalmente */
+  flex-wrap: wrap;     /* Permite que se ajuste en pantallas pequeñas */
+}
+
+/* Estilo del texto dentro de la intro */
+.intro-text {
+  flex: 1 1 400px;     /* Crece y se contrae con base en 400px */
+  font-size: 1rem;     /* Tamaño normal de texto */
+  color: #222;         /* Color gris oscuro */
+  line-height: 1.6;    /* Altura de línea para legibilidad */
+}
+
+/* Imagen dentro de la intro */
+.intro-flex img {
+  flex: 1 1 350px;       /* Tamaño base 350px y flexible */
+  border-radius: 20px;   /* Bordes redondeados */
+  object-fit: cover;     /* La imagen cubre el contenedor */
+  max-width: 25%;       /* No excede el ancho del contenedor */
+  height: auto;          /* Altura automática proporcional */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* Sombra para relieve */
+}
+
+/* Sección misión, visión y valores */
+.mis-vis-val {
+  background: #f7f7f7;     /* Fondo claro */
+  max-width: 1200px;       /* Máximo ancho */
+  margin: 3rem auto;       /* Margen para separarlo */
+  padding: 2rem 1rem;      /* Espaciado interior */
+  border-radius: 15px;     /* Bordes redondeados */
+}
+
+/* Título de la sección misión, visión y valores */
+.mis-vis-val h2 {
+  font-weight: 700;    /* Negrita */
+  font-size: 1.8rem;   /* Tamaño mediano */
+  margin-bottom: 1.5rem; /* Separación */
+  color: #222;         /* Color texto */
+}
+
+/* Contenedor flexible para las tarjetas */
+.mvv-cards {
+  display: flex;        /* Flexbox para tarjetas */
+  gap: 1.5rem;          /* Espaciado entre tarjetas */
+  flex-wrap: wrap;      /* Ajuste en pantallas pequeñas */
+}
+
+/* Cada tarjeta individual */
+.mvv-cards .card {
+  background: white;          /* Fondo blanco */
+  border-radius: 15px;        /* Bordes redondeados */
+  padding: 1rem 1.5rem;       /* Espaciado interior */
+  flex: 1 1 300px;            /* Tamaño base 300px flexible */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Sombra sutil */
+}
+
+/* Título de cada tarjeta */
+.mvv-cards .card h3 {
+  font-weight: 700;       /* Negrita */
+  margin-bottom: 0.8rem;  /* Separación abajo */
+  color: #f97316;         /* Color naranja (marca) */
+}
+
+/* Texto o lista dentro de tarjeta */
+.mvv-cards .card p,
+.mvv-cards .card ul {
+  font-size: 0.9rem;      /* Tamaño texto ligeramente pequeño */
+  color: #555;            /* Gris medio */
+  line-height: 1.4;       /* Espaciado entre líneas */
+}
+
+/* Lista con viñetas en tarjeta */
+.mvv-cards .card ul {
+  list-style-type: disc;  /* Viñetas clásicas */
+  margin-left: 1.2rem;    /* Sangría para la lista */
+}
+
+/* Sección beneficios */
+.beneficios {
+  max-width: 1200px;       /* Máximo ancho */
+  margin: 3rem auto;       /* Separación */
+  padding: 0 1rem;         /* Padding horizontal */
+  display: flex;           /* Flexbox para imagen y texto */
+  gap: 2rem;               /* Separación entre elementos */
+  flex-wrap: wrap;         /* Ajuste en móviles */
+  align-items: center;     /* Alinea verticalmente */
+}
+
+/* Imagen de beneficios */
+.beneficios img {
+  border-radius: 20px;     /* Bordes redondeados */
+  max-width: 100%;         /* Ajusta ancho */
+  flex: 1 1 400px;         /* Tamaño base flexible */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); /* Sombra */
+}
+
+/* Contenedor texto beneficios */
+.beneficios-text {
+  flex: 1 1 400px;         /* Tamaño base flexible */
+}
+
+/* Título texto beneficios */
+.beneficios-text h2 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+/* Párrafo texto beneficios */
+.beneficios-text p {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* Contenedor botones */
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Estilos generales para botones */
+.btn-outline,
+.btn-primary {
+  padding: 0.7rem 1.6rem;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Botón con borde naranja */
+.btn-outline {
+  border-color: #f97316;
+  background: transparent;
+  color: #f97316;
+}
+
+/* Hover para botón outline */
+.btn-outline:hover {
+  background: #f97316;
+  color: white;
+}
+
+/* Botón relleno naranja */
+.btn-primary {
+  background: #f97316;
+  border-color: #f97316;
+  color: white;
+}
+
+/* Hover para botón primario */
+.btn-primary:hover {
+  background: #c65c00;
+  border-color: #c65c00;
+}
+
+/* Contenedor FAQ (Preguntas frecuentes) */
+.faq {
+  max-width: 1200px;
+  margin: 3rem auto 6rem auto;
+  padding: 0 1rem;
+}
+
+/* Título FAQ */
+.faq h2 {
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #f97316;
+}
+
+/* Item FAQ */
+.faq-item {
+  background: #fff;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 1px 6px rgb(0 0 0 / 0.1);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Hover en item FAQ */
+.faq-item:hover {
+  background: #f97316;
+  color: white;
+}
+
+/* Título dentro del item FAQ */
+.faq-item h3 {
+  margin: 0;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Hover en título FAQ */
+.faq-item h3:hover {
+  color: white;
+}
+
+/* Respuesta FAQ inicialmente oculta con display none (modificado luego por Angular *ngIf) */
+.faq-item p {
+  margin: 0.5rem 0 0 0;
+  font-weight: 400;
+  line-height: 1.4;
+  /* display: none; Elimínalo o controla con *ngIf en Angular */
+}
+
+/* Flecha de despliegue FAQ */
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+/* Flecha rotada cuando abierto */
+.arrow.open {
+  transform: rotate(180deg);
+  color: white;
+}
+
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+  /* Apilar columnas en los contenedores flexibles */
+  .intro-flex,
+  .mvv-cards,
+  .beneficios {
+    flex-direction: column;
+  }
+
+  /* Hijos toman ancho completo */
+  .intro-text,
+  .intro-flex img,
+  .mvv-cards .card,
+  .beneficios img,
+  .beneficios-text {
+    flex: none;
+    width: 100%;
+  }
+}

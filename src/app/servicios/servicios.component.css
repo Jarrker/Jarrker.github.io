@@ -1,0 +1,132 @@
+/* Encabezado con imagen y título */
+.servicios-header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Imagen cabecera */
+.servicios-header img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  filter: brightness(0.7);
+}
+
+/* Título sobre imagen */
+.servicios-header h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Título sección */
+h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #222;
+}
+
+/* Contenedor flex servicios */
+.servicios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto 4rem auto;
+}
+
+/* Cada servicio */
+.servicio-item {
+  flex: 1 1 30%;
+  padding: 1rem;
+  border-radius: 15px;
+  color: white;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Fondo naranja para algunos servicios */
+.servicio-item.orange {
+  background-color: #ff7f00;
+}
+
+/* Fondo negro para otros */
+.servicio-item.black {
+  background-color: #222222;
+}
+
+/* Icono redondo blanco */
+.servicio-item .icono {
+  width: 50px;
+  height: 50px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Imagen icono */
+.servicio-item .icono img {
+  width: 30px;
+  height: 30px;
+}
+
+/* Título del servicio */
+.servicio-item h3 {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Descripción */
+.servicio-item p {
+  font-weight: 400;
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Responsive para móvil */
+@media (max-width: 600px) {
+  .servicios-grid {
+    flex-direction: column;
+  }
+
+  .servicio-item {
+    flex: none;
+    width: 100%;
+  }
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+  /* Apilar columnas en los contenedores flexibles */
+  .intro-flex,
+  .mvv-cards,
+  .beneficios {
+    flex-direction: column;
+  }
+
+  /* Hijos toman ancho completo */
+  .intro-text,
+  .intro-flex img,
+  .mvv-cards .card,
+  .beneficios img,
+  .beneficios-text {
+    flex: none;
+    width: 100%;
+  }
+}

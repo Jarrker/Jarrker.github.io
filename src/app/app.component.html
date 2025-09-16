@@ -1,0 +1,117 @@
+<nav class="navbar">
+  <div class="nav-inner">
+    <!-- Logo / marca -->
+    <a class="brand" routerLink="/" (click)="closeMenu()">
+      MELAMINA STUDIO
+      <img src="assets/images/melaminastudioLOGO2.png" alt="MELAMINA STUDIO" />
+    </a>
+
+    <!-- Botón hamburguesa -->
+    <button
+      class="hamburger"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="menuOpen"
+      aria-label="Abrir/Cerrar menú"
+      aria-controls="primary-nav"
+    >
+      &#9776;
+    </button>
+
+    <!-- Links -->
+    <ul id="primary-nav" class="nav-links" [class.open]="menuOpen">
+      <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" (click)="closeMenu()">Inicio</a></li>
+      <li><a routerLink="/servicios" routerLinkActive="active" (click)="closeMenu()">Servicios</a></li>
+      <li><a routerLink="/proyectos" routerLinkActive="active" (click)="closeMenu()">Proyectos</a></li>
+      <li><a routerLink="/nosotros" routerLinkActive="active" (click)="closeMenu()">Nosotros</a></li>
+    </ul>
+  </div>
+
+  <!-- Fondo oscuro para cerrar el menú al tocar fuera -->
+  <div class="backdrop" *ngIf="menuOpen" (click)="closeMenu()"></div>
+</nav>
+
+<router-outlet></router-outlet>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <nav class="navbar">
+  <button class="hamburger" (click)="toggleMenu()" aria-label="Toggle menu">
+    &#9776;
+  </button> -->
+  <!-- menú que será visible o no y que empuja contenido -->
+  <!-- <div [class.active]="menuOpen" class="nav-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Inicio</a>
+    <a routerLink="/servicios" routerLinkActive="active">Servicios</a>
+    <a routerLink="/proyectos" routerLinkActive="active">Proyectos</a>
+    <a routerLink="/nosotros" routerLinkActive="active">Nosotros</a>
+  </div>
+</nav>
+
+<router-outlet></router-outlet> -->
+
+<!-- Botón WhatsApp fijo para contacto -->
+<a href="https://wa.me/+51908685167?text=Hola%2C%20quiero%20cotizar%20un%20mueble" target="_blank" class="btn-whatsapp btn-contacto" aria-label="Contáctanos">
+  Contáctanos
+</a>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-info">
+      <img src="assets/images/melaminastudioLOGO2.png" alt="Logo MELAMINASTUDIO" class="footer-logo" />
+      <ul>
+        <li>ventas&#64;MelaminaStudio.com.pe</li>
+        <!-- <li>(+51) 999 888 777</li> -->
+        <!-- <li>Av. NNNNNNNNNNN 1234 – La Noria</li> -->
+        <li>Ubicados en Trujillo, La libertad</li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h4>SERVICIOS</h4>
+        <ul>
+          <!-- <li>MELAMINA</li> -->
+          <li>MODELADO 3D</li>
+          <li>DISEÑO DE INTERIORES</li>
+          <li>TRABAJOS EN MELAMINA</li>
+        </ul>
+      </div>
+      <div>
+        <h4>MELAMINA STUDIO</h4>
+        <ul>
+          <li>PROYECTOS</li>
+          <li>NOSOTROS</li>
+          <!-- <li>MATERIALES DE CONSTRUCCION</li> -->
+        </ul>
+      </div>
+      <div>
+        <h4>ARQUITECTURA</h4>
+        <ul>
+          <!-- <li>CONSTRUCCION CIVIL</li> -->
+          <li>DISEÑO Y ARQUITECTURA</li>
+          <li>MUEBLES Y ACCESORIOS</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <p class="footer-copy">© 2025 MELAMINASTUDIO. Todos los derechos reservados | Agencia SEO en Trujillo</p>
+</footer>
+
+<!-- Botón WhatsApp flotante -->
+<a href="https://wa.me/+51908685167?text=Hola%2C%20quiero%20cotizar%20un%20mueble" target="_blank" class="btn-whatsapp-float" aria-label="Contactar por WhatsApp">
+  <img src="assets/images/whatsapp.png" alt="WhatsApp" />
+</a>

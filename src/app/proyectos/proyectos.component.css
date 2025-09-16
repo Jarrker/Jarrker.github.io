@@ -1,0 +1,149 @@
+/* Contenedor principal de introducción proyectos */
+.proyectos-intro {
+  max-width: 1200px;
+  margin: 3rem auto 6rem auto;
+  padding: 0 1rem;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Texto introductorio */
+.proyectos-text {
+  flex: 1 1 400px;
+  max-width: 450px;
+}
+
+/* Título y párrafo */
+.proyectos-text h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.proyectos-text p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+/* Botón principal */
+.btn-primary {
+  padding: 0.7rem 1.6rem;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: none;
+  background: #f97316;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #c65c00;
+}
+
+/* Contenedor video y miniaturas */
+.video-container {
+  flex: 1 1 400px;
+  max-width: 450px;
+}
+
+.video-container iframe {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* Miniaturas de video */
+.miniaturas {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.miniaturas img {
+  width: 160px;
+  height: 110px;
+  border-radius: 12px;
+  cursor: pointer;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Grid principal de proyectos */
+.proyectos-grid {
+  max-width: 1200px;
+  margin: 0 auto 3rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+/* Título de grid */
+.proyectos-grid h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+/* Grid items con columnas automáticas */
+.grid-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 1.5rem;
+}
+
+/* Cada artículo proyecto */
+.grid-items article {
+  background: #222;
+  padding: 1rem;
+  border-radius: 20px;
+  color: white;
+  text-align: left;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.5);
+}
+
+/* Imagen proyecto */
+.grid-items article img {
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+  object-fit: cover;
+  height: 180px;
+}
+
+/* Título proyecto */
+.grid-items article h3 {
+  margin: 0.8rem 0 0.5rem 0;
+  font-weight: 700;
+}
+
+/* Descripción proyecto */
+.grid-items article p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #ddd;
+}
+
+/* Responsive para móvil */
+@media (max-width: 600px) {
+  .proyectos-intro {
+    flex-direction: column;
+  }
+
+  .proyectos-text,
+  .video-container {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .grid-items {
+    grid-template-columns: 1fr;
+  }
+}

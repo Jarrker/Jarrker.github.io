@@ -1,0 +1,249 @@
+/* =======================
+   NAVBAR (dropdown móvil)
+   ======================= */
+:root { --nav-h: 56px; }
+
+nav.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #000;
+  color: #fff;
+  width: 100%;
+  box-shadow: 0 2px 4px rgba(0,0,0,.15);
+}
+
+/* Contenedor interno de la barra */
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: var(--nav-h);
+  padding: 0 .75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+
+  /* importante para posicionar el dropdown debajo del botón */
+  position: relative;
+}
+
+/* Marca / logo */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: .5px;
+  white-space: nowrap;
+}
+.brand img { height: 28px; }
+
+/* Enlaces (desktop) */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .98rem;
+  transition: color .25s ease;
+}
+.nav-links a:hover,
+.nav-links a.active { color: #25d366; }
+
+/* Botón hamburguesa (oculto en desktop) */
+.hamburger {
+  display: none;
+  font-size: 1.75rem;
+  line-height: 1;
+  background: none;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+  padding: .25rem .5rem;
+}
+
+/* ====== Tablets y móviles ====== */
+@media (max-width: 900px) {
+  .hamburger { display: inline-block; }
+
+  /* Dropdown anclado al botón (aparece debajo, a la derecha) */
+  .nav-links{
+    display: none;                     /* oculto por defecto */
+    position: absolute;
+    top: calc(100% + 8px);             /* justo debajo de la barra */
+    right: .75rem;                     /* pegado al botón */
+    z-index: 1002;                     /* sobre el contenido */
+    background: #000;
+    border: 1px solid #202020;
+    border-radius: 12px;
+    padding: .75rem 1rem;
+    box-shadow: 0 10px 24px rgba(0,0,0,.35);
+    flex-direction: column;
+    align-items: stretch;
+    gap: .25rem;
+
+    /* ancho y comportamiento si hay muchos items */
+    width: min(320px, 92vw);
+    max-height: calc(100dvh - var(--nav-h) - 16px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .nav-links.open { display: flex; }
+
+  .nav-links li { width: 100%; }
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: .65rem .25rem;
+    font-size: 1rem;
+  }
+
+  /* Capa invisible para cerrar tocando fuera (sin oscurecer) */
+  .backdrop{
+    position: fixed;
+    top: var(--nav-h);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: transparent;           /* no oscurece la página */
+    z-index: 1001;
+  }
+}
+
+/* =======================
+   Botones WhatsApp
+   ======================= */
+.btn-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;  /* Posición desde la derecha */
+  background-color: #25d366;
+  color: white;
+  border-radius: 50px;
+  padding: 12px 18px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  z-index: 1000;
+  font-family: Arial, sans-serif;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe57;
+}
+
+.btn-contacto {
+  right: 75px;
+}
+
+/* =======================
+   Footer
+   ======================= */
+.footer {
+  background-color: #1c1c1c;
+  color: #ddd;
+  padding: 2rem 1rem 1rem;
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.footer-info {
+  flex: 1 1 250px;
+}
+
+.footer-info ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+.footer-logo {
+  width: 140px;
+}
+
+.footer-links {
+  flex: 3 1 600px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-links div {
+  min-width: 120px;
+  margin-bottom: 1rem;
+}
+
+.footer-links h4 {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  color: #ccc;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: #999;
+}
+
+/* =======================
+   Botón WhatsApp flotante
+   ======================= */
+.btn-whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.btn-whatsapp-float:hover {
+  background: #1ebe57;
+}
+
+.btn-whatsapp-float img {
+  width: 64px;
+  height: 64px;
+}

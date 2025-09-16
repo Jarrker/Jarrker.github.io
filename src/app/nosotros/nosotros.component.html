@@ -1,0 +1,60 @@
+<section class="nosotros-intro">
+  <h1>Sobre Nosotros</h1>
+  <div class="intro-flex">
+    <div class="intro-text">
+      <p>Somos una empresa peruana con más de 5 años de trayectoria, especializada en diseño arquitectónico y construcción. Ofrecemos soluciones personalizadas y de alta calidad tanto para proyectos residenciales como comerciales, incluyendo diseño, modelado 3D, y construcción.</p>
+      <p>Nuestra misión es crear espacios innovadores, funcionales y sostenibles, mientras priorizan la confianza, puntualidad y excelencia en cada proyecto.</p>
+    </div>
+    <img src="assets/images/melaminastudioLOGO2.png" alt="Nosotros" />
+  </div>
+</section>
+
+<section class="mis-vis-val">
+  <h2>Nuestra Misión, Visión y Valores</h2>
+  <div class="mvv-cards">
+    <div class="card">
+      <h3>MISIÓN</h3>
+      <p>Proporcione soluciones integrales de diseño y construcción que conviertan habitaciones que satisfagan las necesidades de nuestros clientes con proyectos innovadores, sostenibles y de alta calidad.</p>
+    </div>
+    <div class="card">
+      <h3>VISIÓN</h3>
+      <p>Ser líderes del mercado peruano de diseño y construcción de muebles, ser reconocidos por excelencia en el servicio, innovación y adaptación de la arquitectura y las tendencias tecnológicas.</p>
+    </div>
+    <div class="card">
+      <h3>VALORES</h3>
+      <ul>
+        <li><strong>Responsabilidad.</strong></li>
+        <li><strong>Calidad.</strong></li>
+        <li><strong>Innovación.</strong></li>
+        <li><strong>Compromiso.</strong></li>
+        <li><strong>Sostenibilidad.</strong></li>
+        <li><strong>Integridad.</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!--
+<section class="beneficios">
+  <img src="assets/images/nosotros1.jpg" alt="Beneficios Melamina Studio" />
+  <div class="beneficios-text">
+    <h2>Obtén los beneficios de Melamina Studio</h2>
+    <p>Aprovecha los beneficios de Melamina Studio en Trujillo, especialistas en diseño y construcción, ofreciendo soluciones personalizadas y garantizando calidad.</p>
+    <div class="buttons">
+      <button class="btn-outline">Contáctanos</button>
+      <button class="btn-primary">Mira nuestros proyectos</button>
+    </div>
+  </div>
+</section>
+-->
+<section class="faq">
+  <h2>Preguntas Frecuentes</h2>
+  <div class="faq-item" *ngFor="let item of faqItems; let i = index">
+    <h3 (click)="toggle(i)" style="user-select:none; cursor:pointer;">
+      {{ item.question }}
+      <span class="arrow" [class.open]="isOpen(i)">&#9660;</span>
+    </h3>
+    <p *ngIf="isOpen(i)">
+      {{ item.answer }}
+    </p>
+  </div>
+</section>
